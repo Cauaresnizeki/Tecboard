@@ -1,0 +1,254 @@
+/*definiçao de fontes*/
+@font-face {
+    font-family: "unbounded";
+    src: url("../fontes/Unbounded-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "poppins";
+    src: url("../fontes/Poppins-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    
+}
+
+
+/*reset de margens e paddings*/
+*{
+    margin: 0;
+    padding: 0;
+}
+ 
+
+/*estilo do desktop*/
+body{
+        background-color: #0E1014;
+        color: #ffffff;
+}
+
+
+header img{
+    display: block;
+    margin: 75px 0 0 360px;
+}
+
+
+h1{
+    text-align: center;
+    font-size: 64px;
+    font-family: "unbounded", sans-serif;
+    margin-top: 60px;
+
+}
+
+h1 span{
+    color: #9747FF;
+}
+
+p{
+    font-size: 24px;
+    font-family: "poppins", sans-serif;
+    width: 792px;
+    height: 72px;
+    text-align: center;  
+    margin: 24px auto 0 ;                  
+}
+
+a{
+    color:#ffffff;
+    font-family: "poppins", sans-serif;
+    font-size: 24px;
+    text-decoration: none;
+    background-color: #9747FF;
+    width: 340px;
+    height: 66px;
+    display: block;
+    text-align: center;
+    line-height: 66px;
+    border-radius: 36px;
+    margin: 40px auto;
+}
+
+a:hover{
+    background-color: #8233E8;
+}
+
+section img{
+    display: block;
+    width: 792px;
+    height: 446px;
+    margin: 0 auto;
+}
+
+@media(max-width: 768px){
+
+    header img{
+        margin: 65px 0 0 60px;
+    }
+
+    p{
+        width: 648px;
+        height: 108px;
+        text-align: center;  
+        margin: 24px auto 0 ;                  
+    }
+}
+
+@media(max-width: 375px){
+
+    header img{
+        margin: 32px 0 0 16px;
+
+    }
+
+    h1{
+        font-size: 40px;
+    }
+
+    p{
+        font-size: 20px;
+        width: 340px;
+        
+    }
+    
+    a{
+        font-size: 20px;
+        width: 251px;
+
+    }
+
+    section img{
+
+        width: 341px;
+        height: 230px;
+
+    }
+
+
+}
+
+
+
+
+
+
+/*
+p span{
+    color: red;
+}
+    se queremos colocar um estilo para um elemento que está dentro de outro elemento,
+    colocamos o nome do elemento pai, depois um espaço e depois o nome do elemento filho
+    exemplo: p span, significa que queremos colocar um estilo para o elemento span que está 
+    dentro do elemento p.
+*/
+
+/*H1{
+    color: #fff;
+}
+    como o H1 é um elemento, podemos colocar o estilo para ele, 
+    colocando o nome do elemento e abrindo chaves, dentro das chaves 
+    colocamos o estilo que queremos aplicar a ele.
+*/
+
+/*H1, p, a{
+    color: #fff;
+}
+    podemos colocar o mesmo estilo para mais de um elemento, separando-os por vírgula.
+*/
+
+/*.cor-branca{
+    color: #fff;
+}
+    podemos criar uma classe, colocando um ponto antes do nome da classe, 
+    e depois abrindo chaves, dentro das chaves colocamos o estilo que queremos aplicar a ela.
+*/
+
+/*font-family: 'Arial';*/
+/*font-family: 'sans-serif';*/                            
+/*font-family: 'cursive';*/         
+/*font-family: 'monospace';*/
+/*font-family: 'serif';*/
+/*sao estilos de fontes genericas.*/
+/*fonte passada por virgula cria uma hierarquia, 
+caso a primeira fonte não esteja disponível, 
+ele vai para segunda e assim por diante.*/
+
+/*text-align: center;
+    line-height: 66px;
+   uma propriedade que alinha o texto horizontalmente,
+   e a outra propriedade que alinha o texto verticalmente,
+   nesse caso, o texto vai ficar centralizado dentro do elemento a.    
+*/
+
+/*width: 340px;
+    height: 66px;
+   uma propriedade que define a largura do elemento a,
+   e a outra propriedade que define a altura do elemento a.    
+*/
+
+/*display: block;
+    uma propriedade que define o elemento a como um bloco, 
+   ou seja, ele vai ocupar toda a largura disponível e vai quebrar a linha.
+*/
+
+/*background-color: #9747FF;
+    uma propriedade que define a cor de fundo do elemento a.
+*/
+
+/*text-decoration: none;
+    uma propriedade que remove o sublinhado do elemento a.
+*/
+
+
+/*padding-top: 24px;
+    padding-bottom: 24px;
+    padding-left: 48px;
+    padding-right: 48px;
+   uma propriedade que define o espaçamento interno do elemento a, 
+   nesse caso, o espaçamento interno é de 24px no topo e na parte inferior,
+   e de 48px na esquerda e na direita.
+*/
+
+/*border-radius: 36px;
+    uma propriedade que define o arredondamento dos cantos do elemento a.
+    criando um efeito de borda arredondada, nesse caso, o arredondamento é de 36px.
+*/
+
+/*margin-top: 100px;
+    margin-right: 790px;
+    margin-left: 790px;
+    margin-bottom: 10px;
+   uma propriedade que define o espaçamento externo do elemento a, 
+   nesse caso, o espaçamento externo é de 100px no topo, 790px na direita e na esquerda,
+   e de 10px na parte inferior
+   ordem de sentido: top, right, bottom, left.
+*/
+
+/*margin: 100px 790px 10px 790px;
+   uma propriedade que define o espaçamento externo do elemento a, 
+   nesse caso, o espaçamento externo é de 100px no topo, 790px na direita e na esquerda,
+   e de 10px na parte inferior
+   ordem de sentido: top, right, bottom, left.
+   forma resumida da propriedade margin, onde podemos definir os quatro valores em uma única linha.
+*/
+
+/* margin: 0 auto;
+    ele cenntraliza o elemento a horizontalmente, ou seja, ele vai ficar no centro da tela.
+    sempre automaticamente.
+*/
+
+/*  width: 792px;
+    height: 446px;
+    uma propriedade que define a largura e a altura da imagem,
+    nesse caso, a largura é de 792px e a altura é de 446px
+*/
+
+/* a:hover{
+    background-color: #8233E8;
+}
+    uma propriedade que define a cor de fundo do elemento a quando o mouse estiver sobre ele.
+*/
